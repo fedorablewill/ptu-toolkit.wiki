@@ -1,5 +1,5 @@
 # Client/Server Descriptions
-Note: The goal is to make it so that if someone wants to make their own version of one or more of these parts, they can. The following is what will be provided as a part of the toolkit.
+***Note:** The goal is to make it so that if someone wants to make their own version of one or more of these parts, they can. The following is what will be provided as a part of the toolkit.*
 
 **[Player Client](https://github.com/absorr/ptu-toolkit/wiki/Player-Client):** Used by the individual players. Generally, it doesn't do many of its own calculations. It sends requests to the GM Client using the Battler->Messages API. A GM may open up a player client in a new tab to generate a random Pokemon and play it.
 
