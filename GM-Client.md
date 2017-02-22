@@ -11,6 +11,7 @@ Easily the coolest and most extensive part of it all. This is the glue that hold
 * Show the action log (like a real Pokemon game, it will say things like "Eevee used Dig!" and "It was super effective!")
 * Manage various settings
 * Edit Pokemon
+
 ### Back End
 * Calculate rolls
 * Deal damage
