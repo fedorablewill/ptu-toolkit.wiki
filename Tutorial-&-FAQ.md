@@ -69,4 +69,4 @@ Right now, you can use it to access data like Pokedex entries, move/ability data
 That's not a question, but yeah it's hard to easily get your players in with the random ID you're given. While it's not possible for you to change the ID, you can make it easier to enter the ID by clicking the share icon next to the ID (on the GM Client) and giving your players the customized link that appears.
 
 ### Q: I want to support you guys and help you code!
-Also not a question, dude, but it's appreciated! Reach out to the project leader via email at stephensow1@mymail.nku.edu
+Also not a question, home slice, but it's appreciated! Reach out to the project leader via email at stephensow1@mymail.nku.edu
