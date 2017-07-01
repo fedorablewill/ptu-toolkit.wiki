@@ -1,5 +1,5 @@
 # How to use PTU Toolkit
-Welcome! We are so glad you're interested in using the PTU Toolkit. Here's what you need to know:## 
+Welcome! We are so glad you're interested in using the PTU Toolkit. Here's what you need to know:
 
 ## 1. Get Set Up
 a. Have your GM open the [GM Client](http://ptu.will-step.com/host.php).
@@ -22,6 +22,7 @@ a. If you have used roll20 before, you may import Pokemon by hitting "Import"
 
 ### Adding Pokemon
 a. Select "Create" and fill out the various fields
+
 b. Hit the green "Save" button at the bottom of the creator form
 
 ### Generate Pokemon
@@ -52,3 +53,20 @@ b. Find the Heal field and enter the amount you want to heal it by.
 * **Healing to full health:** Enter a big-ol' number. The health will not be set to above the max
 
 **Known issue with health updating after a healing. Don't hit heal multiple times, their health will update once hit again.**
+
+# Frequently Asked Questions
+
+### Q: Does it work for mobile?
+Yeah it does! Players can join in from their phones to command their Pokemon. However, we recommend that your GM uses the GM Client from a desktop/laptop or tablet.
+
+### Q: What's the progress looking like?
+If you're curious to see what we're currently working on, you can view our [Trello board](https://trello.com/b/ZyDHzU9o/ptu-toolkit). A complete list of what's yet to come is on our [forum post](http://forums.pokemontabletop.com/topic/30067445/1/).
+
+### Q: You guys have an API? What can I use it for?
+Right now, you can use it to access data like Pokedex entries, move/ability data, and more! That way, you can make your own app easier. [API Documentation](https://github.com/absorr/ptu-toolkit/wiki/Server-API)
+
+### Q: Holy moly, that GM ID it gave me looks like nonsense!
+That's not a question, but yeah it's hard to easily get your players in with the random ID you're given. While it's not possible for you to change the ID, you can make it easier to enter the ID by clicking the share icon next to the ID (on the GM Client) and giving your players the customized link that appears.
+
+### Q: I want to support you guys and help you code!
+Also not a question, dude, but it's appreciated! Reach out to the project leader via email at stephensow1@mymail.nku.edu
