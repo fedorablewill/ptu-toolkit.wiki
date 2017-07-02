@@ -70,3 +70,6 @@ That's not a question, but yeah it's hard to easily get your players in with the
 
 ### Q: I want to support you guys and help you code!
 Also not a question, home slice, but it's appreciated! Reach out to the project leader via email at stephensow1@mymail.nku.edu
+
+### Q: I don't code. How can I support you?
+Head over to [our post](http://forums.pokemontabletop.com/topic/30067445/1/) on the Pokemon Tabletop Forums and leave your feedback! We can't improve without your feedback, and having people reply on our post means it gets bumped back up top where people can see it.
