@@ -17,8 +17,8 @@ c. Have your players open a new browser tab for each Pokemon they want to use.
 
 a. Open the "Pokemon" tab at the bottom of the GM client.
 
-### Roll20 Users
-a. If you have used roll20 before, you may import Pokemon by hitting "Import"
+### Roll20 & Fancy Sheet Users
+a. If you have used roll20 before, or use the Fancy Sheet, you may import Pokemon by hitting "Import"
 
 ### Adding Pokemon
 a. Select "Create" and fill out the various fields
