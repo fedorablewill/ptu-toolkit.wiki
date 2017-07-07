@@ -58,14 +58,21 @@ b. Find the Heal field and enter the amount you want to heal it by.
 To have your Pokemon fight things outside of the battler (like players or NPCs), some actions will need to take place outside of the PTU Toolkit.
 
 **Attacking Non-Pokemon**
+
 a. Select a move you would like to perform
+
 b. Select 'Other Target' as the target
+
 c. The amount of damaged that the Pokemon is dealing will show on the GM Client
 
 **Being Attacked by Non-Pokemon**
+
 a. Calculate the amount of damage the attacker is dealing
+
 b. Navigate to 'Manage' on the Player Client
+
 c. Enter the amount of damage, the move type, and whether the move is physical or special
+
 d. Hit go
 
 # Frequently Asked Questions
