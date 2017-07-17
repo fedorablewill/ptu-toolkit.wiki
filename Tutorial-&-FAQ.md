@@ -75,10 +75,20 @@ c. Enter the amount of damage, the move type, and whether the move is physical o
 
 d. Hit go
 
-# Capabilities & Work Arrounds
+# Capabilities & Work Arounds
 The toolkit is still being worked on! Right now, it will absolutely work, but there are tweaks still being made and some bits aren't automated yet.
 
-List of work arrounds coming soon.
+## Must Do Outside of Toolkit
+* Keep track of damage bonuses given by features or from the effect of a move
+* Account for weather (optional)
+* Everything for non-pokemon combatants
+* Grid
+
+## Work Arrounds
+* Grid/Range: Figure out if it's in range before you hit
+* Evolving: Account for base-stat changes!
+
+Full list of work arounds coming soon.
 
 # Frequently Asked Questions
 
