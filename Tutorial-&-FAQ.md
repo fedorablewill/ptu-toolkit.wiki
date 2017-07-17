@@ -75,6 +75,11 @@ c. Enter the amount of damage, the move type, and whether the move is physical o
 
 d. Hit go
 
+# Capabilities & Work Arrounds
+The toolkit is still being worked on! Right now, it will absolutely work, but there are tweaks still being made and some bits aren't automated yet.
+
+List of work arrounds coming soon.
+
 # Frequently Asked Questions
 
 ### Q: Does it work for mobile?
